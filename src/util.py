@@ -34,7 +34,6 @@ def save(args, model, info):
     with open(os.path.join(save_dir, 'info.txt'), 'w') as f:
         f.write(' '.join(map(str, info)))
 
-# 分层抽样
 def split_data():
     open_path = "./data/CTRDG/CTRDG_data.csv"
     save_path = "./data/CTRDG/"

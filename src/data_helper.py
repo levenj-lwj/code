@@ -10,7 +10,6 @@ from transformers import AutoTokenizer
 
 
 def tokenize(lines, token='word'):
-    """将文本行拆分为单词或字符词元"""
     if token == 'word':
         lines_list = []
         for line in lines:
@@ -35,7 +34,6 @@ def split_sentences(text_data, separator):
     return text_list
 
 def sent_truncate_pad(text, sent_num, token_num):
-    """截断或填充文本句子"""
     valid_len = len(text)
     if valid_len > sent_num:
         return text[:sent_num], sent_num
